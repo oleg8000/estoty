@@ -1,0 +1,5 @@
+logger:
+  level: DEBUG
+
+runtime:
+  http_key: "estoty_s2s_key"
